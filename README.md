@@ -1,4 +1,5 @@
 # 언령(言霊) — 문자가 사라진 세계
+> **EN** — Kotodama is a hiragana/katakana-learning roguelike for Korean learners. Reclaim the characters stolen by a yokai while drilling kana until you can read them at a glance. TypeScript + Vite, auto-deployed to GitHub Pages. Play: https://unogim4.github.io/kotodama-roguelike/
 
 한국인 학습자를 위한 **히라가나·카타카나 학습 로그라이크** (본편 개발 중).
 글자를 먹는 대요괴 모지쿠이에게 문자를 빼앗긴 세계에서, 견습 언령사 코토하가 글자를 하나씩 되찾는다.
